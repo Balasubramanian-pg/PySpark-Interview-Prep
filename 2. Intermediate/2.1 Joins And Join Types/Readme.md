@@ -2,6 +2,18 @@
 
 Joins are the fundamental operation for combining rows from two or more DataFrames based on a related column or expression. In distributed computing, the choice of join type and execution strategy has an outsized impact on performance, often determining whether a job completes in minutes or hours. PySpark supports the full spectrum of SQL join semantics, and Spark 3.x adds adaptive query execution (AQE) and fine-grained join hints to give engineers more control over how joins are physically executed.
 
+## Interview TL;DR
+
+Choose a join by the rows you need first, then think about the physical strategy Spark will use.
+
+- **Inner** keeps matching rows from both sides.
+- **Left/right/full outer** preserve unmatched rows from one or both sides and fill missing values with `NULL`.
+- **Left semi** keeps left rows that have a match without adding right columns.
+- **Left anti** keeps left rows that have no match and is a good fit for `NOT EXISTS` logic.
+- **Cross** creates every pair of rows and is dangerous unless both inputs are intentionally small.
+
+For performance, let Catalyst choose when possible. Broadcast a genuinely small side to avoid a shuffle, use a sort-merge join for large distributed inputs, and inspect the physical plan with `explain()` before adding a hint. A hint is a request, not a guarantee, so verify the resulting plan and watch for skew.
+
 ### Join Types
 
 The `DataFrame.join()` method accepts a `how` parameter that determines the join semantics. The following table summarizes the available join types.
