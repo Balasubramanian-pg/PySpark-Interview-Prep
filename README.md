@@ -1,8 +1,10 @@
 # PySpark Interview Prep — 229 Curated Q&A Guides, Architecture Diagrams & Interactive Wiki
 
-[![GitHub stars](https://img.shields.io/github/stars/Balasubramanian-pg/PySpark-Interview-Prep?style=flat-square)](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/stargazers) [![GitHub forks](https://img.shields.io/github/forks/Balasubramanian-pg/PySpark-Interview-Prep?style=flat-square)](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/network/members) [![Last commit](https://img.shields.io/github/last-commit/Balasubramanian-pg/PySpark-Interview-Prep?style=flat-square)](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/commits/main) [![Guides](https://img.shields.io/badge/Q%26A%20Guides-229-blue?style=flat-square)](#complete-guide-index) [![Live Wiki](https://img.shields.io/badge/Live%20Wiki-GitHub%20Pages-success?style=flat-square)](https://balasubramanian-pg.github.io/PySpark-Interview-Prep/) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](#contributing)
+[![GitHub stars](https://img.shields.io/github/stars/Balasubramanian-pg/PySpark-Interview-Prep?style=flat-square)](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/stargazers) [![GitHub forks](https://img.shields.io/github/forks/Balasubramanian-pg/PySpark-Interview-Prep?style=flat-square)](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/network/members) [![Last commit](https://img.shields.io/github/last-commit/Balasubramanian-pg/PySpark-Interview-Prep?style=flat-square)](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/commits/main) [![Guides](https://img.shields.io/badge/Q%26A%20Guides-229-blue?style=flat-square)](#complete-guide-index) [![Crash Course](https://img.shields.io/badge/48h%20Crash%20Course-30%20Must--Knows-orange?style=flat-square)](./crash-course.md) [![Live Wiki](https://img.shields.io/badge/Live%20Wiki-GitHub%20Pages-success?style=flat-square)](https://balasubramanian-pg.github.io/PySpark-Interview-Prep/) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/blob/main/LICENSE) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](./CONTRIBUTING.md)
 
 > An open-source, structured PySpark interview preparation repository and interactive VitePress wiki featuring **229 curated Q&A guides** across **36 topic modules** and **4 skill levels** (Fundamentals, Intermediate, Advanced, and Senior Dev). Designed for data engineers, analytics engineers, and Apache Spark practitioners preparing for technical interviews covering Spark internals, Catalyst/Tungsten, AQE, data skew, OOM debugging, Structured Streaming, Delta Lake, FinOps, and governance.
+
+> **Preparing for an interview soon?** Start with the [**48-Hour PySpark Interview Crash Course**](./crash-course.md) (30 highest-signal questions). **Star** this repo to bookmark it, or **fork** it to track your own study checklist!
 
 <p align="center">
   <img width="1024" height="1536" alt="PySpark Interview Prep roadmap cover" src="https://github.com/user-attachments/assets/3367056f-e316-4ed1-b899-10989373ecea" />
@@ -11,6 +13,7 @@
 ## Quick Navigation
 
 - [Interactive Live Wiki](#interactive-live-wiki)
+- [48-Hour Crash Course](./crash-course.md)
 - [Repository Structure](#repository-structure)
 - [Learning Path by Role](#learning-path-by-role)
 - [Complete Guide Index](#complete-guide-index)
@@ -21,14 +24,16 @@
 - [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 - [How to Cite This Repository](#how-to-cite-this-repository)
 - [Contributing](#contributing)
-- [Security](#security)
+- [License & Security](#license--security)
 
 ## Interactive Live Wiki
 
 Browse all guides with unified sidebar navigation, full-text search, dark mode, and rendered Mermaid architecture diagrams at the hosted site:
 
 - **Live Site:** [https://balasubramanian-pg.github.io/PySpark-Interview-Prep/](https://balasubramanian-pg.github.io/PySpark-Interview-Prep/)
-- **LLM Index:** [`llms.txt`](./llms.txt) (canonical guide index following the [llmstxt.org](https://llmstxt.org/) specification)
+- **48-Hour Crash Course:** [`crash-course.md`](./crash-course.md) (checklist of the 30 must-know guides)
+- **LLM Index:** [`llms.txt`](./llms.txt) (also hosted at [`/llms.txt`](https://balasubramanian-pg.github.io/PySpark-Interview-Prep/llms.txt))
+- **Sitemap:** [`sitemap.xml`](https://balasubramanian-pg.github.io/PySpark-Interview-Prep/sitemap.xml)
 
 To run the VitePress wiki locally:
 
@@ -45,20 +50,20 @@ The repository contains **268 total Markdown files**: **229 Q&A guides**, **36 m
 
 | Level / Module | Modules | Q&A Guides | Key Topics Covered |
 | :--- | :---: | :---: | :--- |
-| [**1. Fundamentals**](./1.%20Fundamentals) | 8 | 60 | Spark Driver, Executors, Cluster Manager, RDD vs DataFrame vs Dataset, lazy evaluation, lineage, reads/writes, select/filter, nulls, aggregations, and SparkSession. |
-| [**2. Intermediate**](./2.%20Intermediate) | 10 | 67 | Joins, window functions, complex nested types, date/time, regex & strings, pivoting, UDFs, data quality validation, file formats (Parquet/ORC/Avro), and set operations. |
-| [**3. Advanced**](./3.%20Advanced) | 10 | 56 | Partitioning & bucketing, shuffling, join strategies (BHJ/SMJ/SHJ), caching & persistence, data skew mitigation, Catalyst & Tungsten, AQE, broadcast/accumulators, and Pandas UDFs. |
-| [**4. Senior Dev**](./4.%20Senior%20Dev) | 8 | 46 | JVM on-heap/off-heap memory & OOMs, Spark UI & log analysis, Structured Streaming, Delta Lake & Lakehouse, cluster sizing & dynamic allocation, unit testing, FinOps, and security. |
+| [**1. Fundamentals**](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/1.%20Fundamentals) | 8 | 60 | Spark Driver, Executors, Cluster Manager, RDD vs DataFrame vs Dataset, lazy evaluation, lineage, reads/writes, select/filter, nulls, aggregations, and SparkSession. |
+| [**2. Intermediate**](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/2.%20Intermediate) | 10 | 67 | Joins, window functions, complex nested types, date/time, regex & strings, pivoting, UDFs, data quality validation, file formats (Parquet/ORC/Avro), and set operations. |
+| [**3. Advanced**](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/3.%20Advanced) | 10 | 56 | Partitioning & bucketing, shuffling, join strategies (BHJ/SMJ/SHJ), caching & persistence, data skew mitigation, Catalyst & Tungsten, AQE, broadcast/accumulators, and Pandas UDFs. |
+| [**4. Senior Dev**](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/4.%20Senior%20Dev) | 8 | 46 | JVM on-heap/off-heap memory & OOMs, Spark UI & log analysis, Structured Streaming, Delta Lake & Lakehouse, cluster sizing & dynamic allocation, unit testing, FinOps, and security. |
 | **Total** | **36** | **229** | End-to-end PySpark & Apache Spark interview preparation |
 
 ## Learning Path by Role
 
 | Target Role | Recommended Path | Focus Modules |
 | :--- | :--- | :--- |
-| **Junior Data Engineer / New Grad** | Start with **1. Fundamentals** → core **2. Intermediate** | [1.1 Spark Architecture](./1.%20Fundamentals/1.1%20Spark%20Architecture%20Basics), [1.2 RDD vs DataFrame](./1.%20Fundamentals/1.2%20RDD%20Vs%20DataFrame%20Vs%20Dataset), [1.3 Lazy Evaluation](./1.%20Fundamentals/1.3%20Lazy%20Evaluation%20And%20Lineage), [2.1 Joins](./2.%20Intermediate/2.1%20Joins%20And%20Join%20Types), [2.2 Window Functions](./2.%20Intermediate/2.2%20Window%20Functions) |
-| **Data Engineer (2–4 Years)** | Focus on **2. Intermediate** → **3. Advanced** | [2.3 Complex Data Types](./2.%20Intermediate/2.3%20Complex%20Data%20Types), [2.9 File Formats](./2.%20Intermediate/2.9%20File%20Formats%20And%20Compression), [3.1 Partitioning & Bucketing](./3.%20Advanced/3.1%20Partitioning%20And%20Bucketing), [3.3 Join Strategies](./3.%20Advanced/3.3%20Join%20Strategies), [3.5 Data Skew](./3.%20Advanced/3.5%20Handling%20Data%20Skewness), [3.7 AQE](./3.%20Advanced/3.7%20Adaptive%20Query%20Execution%20AQE) |
-| **Senior / Staff Data Engineer** | Deep-dive into **3. Advanced** → **4. Senior Dev** | [3.6 Spark SQL Engine](./3.%20Advanced/3.6%20Spark%20SQL%20Engine), [4.1 Memory & OOMs](./4.%20Senior%20Dev/4.1%20Memory%20Management%20And%20OOM%20Errors), [4.2 Spark UI & Logs](./4.%20Senior%20Dev/4.2%20Spark%20UI%20And%20Log%20Analysis), [4.3 Structured Streaming](./4.%20Senior%20Dev/4.3%20Structured%20Streaming), [4.4 Delta Lake](./4.%20Senior%20Dev/4.4%20Delta%20Lake%20And%20Lakehouse%20Architecture), [4.7 FinOps](./4.%20Senior%20Dev/4.7%20Cost%20Optimization%20And%20FinOps) |
-| **Analytics / ML Engineer & Interviewers** | Cherry-pick optimization, testing, and governance guides | [2.7 UDFs](./2.%20Intermediate/2.7%20User%20Defined%20Functions%20UDFs), [2.8 Data Quality](./2.%20Intermediate/2.8%20Data%20Quality%20And%20Validation), [3.9 Pandas UDFs](./3.%20Advanced/3.9%20Vectorized%20UDFs%20And%20Pandas%20UDFs), [4.6 Unit Testing](./4.%20Senior%20Dev/4.6%20Unit%20Testing%20In%20PySpark), [4.8 Security & Governance](./4.%20Senior%20Dev/4.8%20Security%20And%20Governance) |
+| **Junior Data Engineer / New Grad** | Start with **1. Fundamentals** → core **2. Intermediate** | [1.1 Spark Architecture](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/1.%20Fundamentals/1.1%20Spark%20Architecture%20Basics), [1.2 RDD vs DataFrame](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/1.%20Fundamentals/1.2%20RDD%20Vs%20DataFrame%20Vs%20Dataset), [1.3 Lazy Evaluation](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/1.%20Fundamentals/1.3%20Lazy%20Evaluation%20And%20Lineage), [2.1 Joins](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/2.%20Intermediate/2.1%20Joins%20And%20Join%20Types), [2.2 Window Functions](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/2.%20Intermediate/2.2%20Window%20Functions) |
+| **Data Engineer (2–4 Years)** | Focus on **2. Intermediate** → **3. Advanced** | [2.3 Complex Data Types](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/2.%20Intermediate/2.3%20Complex%20Data%20Types), [2.9 File Formats](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/2.%20Intermediate/2.9%20File%20Formats%20And%20Compression), [3.1 Partitioning & Bucketing](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/3.%20Advanced/3.1%20Partitioning%20And%20Bucketing), [3.3 Join Strategies](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/3.%20Advanced/3.3%20Join%20Strategies), [3.5 Data Skew](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/3.%20Advanced/3.5%20Handling%20Data%20Skewness), [3.7 AQE](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/3.%20Advanced/3.7%20Adaptive%20Query%20Execution%20AQE) |
+| **Senior / Staff Data Engineer** | Deep-dive into **3. Advanced** → **4. Senior Dev** | [3.6 Spark SQL Engine](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/3.%20Advanced/3.6%20Spark%20SQL%20Engine), [4.1 Memory & OOMs](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/4.%20Senior%20Dev/4.1%20Memory%20Management%20And%20OOM%20Errors), [4.2 Spark UI & Logs](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/4.%20Senior%20Dev/4.2%20Spark%20UI%20And%20Log%20Analysis), [4.3 Structured Streaming](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/4.%20Senior%20Dev/4.3%20Structured%20Streaming), [4.4 Delta Lake](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/4.%20Senior%20Dev/4.4%20Delta%20Lake%20And%20Lakehouse%20Architecture), [4.7 FinOps](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/4.%20Senior%20Dev/4.7%20Cost%20Optimization%20And%20FinOps) |
+| **Analytics / ML Engineer & Interviewers** | Cherry-pick optimization, testing, and governance guides | [2.7 UDFs](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/2.%20Intermediate/2.7%20User%20Defined%20Functions%20UDFs), [2.8 Data Quality](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/2.%20Intermediate/2.8%20Data%20Quality%20And%20Validation), [3.9 Pandas UDFs](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/3.%20Advanced/3.9%20Vectorized%20UDFs%20And%20Pandas%20UDFs), [4.6 Unit Testing](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/4.%20Senior%20Dev/4.6%20Unit%20Testing%20In%20PySpark), [4.8 Security & Governance](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/tree/main/4.%20Senior%20Dev/4.8%20Security%20And%20Governance) |
 
 ## Complete Guide Index
 
@@ -552,8 +557,13 @@ If you reference these guides in a blog post, course, or study plan, please cite
 
 ## Contributing
 
-Contributions, corrections, and new PySpark interview questions are welcome! Fork the repository, make your edits, and open a pull request. If you spot a broken link or a technical inaccuracy, please open an issue.
+Contributions, corrections, and new PySpark interview questions are welcome!
 
-## Security
+- Read [`CONTRIBUTING.md`](./CONTRIBUTING.md) for local VitePress setup and guide conventions.
+- Looking for a quick win? Browse our [`good first issue`](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/labels/good%20first%20issue) list.
+- Preparing for an interview? **Star** this repository for easy reference, or **fork** it to track your own progress with [`crash-course.md`](./crash-course.md).
 
-Please see [`SECURITY.md`](./SECURITY.md) for reporting security concerns.
+## License & Security
+
+- **License:** Distributed under the [MIT License](https://github.com/Balasubramanian-pg/PySpark-Interview-Prep/blob/main/LICENSE).
+- **Security:** Please see [`SECURITY.md`](./SECURITY.md) for reporting security concerns.

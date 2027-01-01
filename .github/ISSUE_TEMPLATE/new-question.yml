@@ -1,0 +1,37 @@
+name: New Interview Question
+description: Suggest or contribute a new PySpark interview Q&A guide
+title: "[Question]: "
+labels: ["enhancement", "documentation"]
+body:
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Skill Level / Tier
+      options:
+        - 1. Fundamentals
+        - 2. Intermediate
+        - 3. Advanced
+        - 4. Senior Dev
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Target Module
+      placeholder: "e.g., 3.5 Handling Data Skewness or 4.4 Delta Lake And Lakehouse Architecture"
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Proposed Interview Question
+      description: Write the question the way an interviewer would ask it.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Key Points / Code / Diagram Ideas
+      description: Outline the core answer points, Spark version nuances, or code examples to cover.
+    validations:
+      required: false

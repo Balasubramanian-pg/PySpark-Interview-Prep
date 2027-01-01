@@ -1,0 +1,26 @@
+name: Content Correction or Broken Link
+description: Report a typo, technical inaccuracy, or broken link in a guide or the VitePress wiki
+title: "[Fix]: "
+labels: ["bug", "documentation"]
+body:
+  - type: input
+    id: file_path
+    attributes:
+      label: Guide Path or Wiki URL
+      placeholder: "e.g., 3. Advanced/3.3 Join Strategies/..."
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What needs fixing?
+      description: Describe the typo, inaccuracy, rendering issue, or broken link.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Correction (optional)
+      description: Share the corrected text, snippet, or link if you have it handy.
+    validations:
+      required: false
