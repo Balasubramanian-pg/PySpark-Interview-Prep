@@ -28,6 +28,42 @@ PySpark tests can be written with Python's built-in `unittest` or with `pytest`.
 
 For new projects, `pytest` is generally preferred because of its concise syntax and fixture model. Existing projects often use `unittest` and can run `pytest` on top of it.
 
+#### Pytest and Chispa Quick Start
+
+`pytest` provides fixtures and parametrization, while [chispa](https://github.com/MrPowers/chispa) adds readable assertions for DataFrame schemas and rows. Install both in the test environment:
+
+```bash
+pip install pytest chispa
+```
+
+A small fixture keeps the Spark session local and quiet:
+
+```python
+import pytest
+from chispa import assert_df_equality
+from pyspark.sql import SparkSession
+
+@pytest.fixture(scope="session")
+def spark():
+    session = (
+        SparkSession.builder
+        .master("local[2]")
+        .appName("PySparkTests")
+        .config("spark.ui.enabled", "false")
+        .config("spark.sql.shuffle.partitions", "2")
+        .getOrCreate()
+    )
+    yield session
+    session.stop()
+
+def test_projection(spark):
+    actual = spark.createDataFrame([(1, "Ada")], ["id", "name"]).select("name")
+    expected = spark.createDataFrame([("Ada",)], ["name"])
+    assert_df_equality(actual, expected, ignore_nullable=True)
+```
+
+Use plain `assert` for Python helper functions, and use `assert_df_equality` when the result is a DataFrame. Keep `ignore_nullable` explicit when nullability is not part of the contract.
+
 #### Setting Up a Test SparkSession
 
 Every PySpark unit test needs a `SparkSession`. The key is to run it locally, with minimal resources, and reuse it across tests to avoid startup overhead.
